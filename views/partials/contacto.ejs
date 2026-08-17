@@ -1,0 +1,33 @@
+<section id="contacto" class="section fade-up" style="background-color:#0a0b0e;">
+    <div class="container">
+        <h2 class="section-title">Hablemos de tu <span style="background: linear-gradient(135deg, #7ad0ff, #4a9eff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">proyecto</span></h2>
+        <p class="section-subtitle">Cuéntanos tu idea y te daremos una cotización en 24 horas.</p>
+        <div class="contacto-wrapper">
+            <div class="contacto-info">
+                <h3>📬 Contáctanos</h3>
+                <p>Estamos listos para escucharte. Elige el medio que prefieras.</p>
+                <div class="contacto-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>byycode.developer@gmail.com.com</span>
+                </div>
+                <div class="contacto-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>+53 53588743</span>
+                </div>
+                <a href="https://wa.me/5491112345678?text=Hola%20ByYcode%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" class="whatsapp-btn">
+                    <i class="fab fa-whatsapp"></i> Escríbenos por WhatsApp
+                </a>
+            </div>
+            <form id="contact-form" class="contacto-form" action="/contact" method="POST">
+                <input type="text" name="name" placeholder="Tu nombre *" required />
+                <input type="email" name="email" placeholder="Tu correo *" required />
+                <input type="text" name="company" placeholder="Empresa (opcional)" />
+                <textarea name="message" placeholder="Cuéntanos tu proyecto o necesidad..." required></textarea>
+                <button type="submit" class="btn-primary">
+                    <i class="fas fa-paper-plane"></i> Enviar mensaje
+                </button>
+                <div id="form-message"></div>
+            </form>
+        </div>
+    </div>
+</section>

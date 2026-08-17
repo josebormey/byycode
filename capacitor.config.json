@@ -1,0 +1,9 @@
+{
+  "appId": "com.byycode.app",
+  "appName": "ByYcode",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}

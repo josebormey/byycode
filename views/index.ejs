@@ -1,0 +1,44 @@
+<%- include('partials/head') %>
+<body>
+    <%- include('partials/header') %>
+    <%- include('partials/hero') %>
+    <%- include('partials/clientes') %>
+    <%- include('partials/servicios') %>
+    <%- include('partials/tecnologias') %>    <!-- NUEVO -->
+    <%- include('partials/equipo') %>         <!-- NUEVO -->
+    <%- include('partials/metodologia') %>
+    <%- include('partials/portafolio') %>
+    <%- include('partials/testimonios') %>
+    <%- include('partials/faq') %>
+    <%- include('partials/contacto') %>
+    <%- include('partials/footer') %>
+    
+    <button id="scrollToTop" aria-label="Volver arriba">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <%- include('partials/scripts') %>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const header = document.querySelector('header');
+        const hero = document.getElementById('hero');
+
+        if (header && hero) {
+            function ajustarEspacio() {
+                const alturaHeader = header.offsetHeight;
+                const paddingTop = alturaHeader + 20;
+                hero.style.paddingTop = paddingTop + 'px';
+                // 👇 Esto mostrará el valor en la consola
+                console.log('Header height:', alturaHeader, 'Aplicando padding-top:', paddingTop);
+            }
+
+            ajustarEspacio();
+            window.addEventListener('resize', ajustarEspacio);
+        } else {
+            console.warn('No se encontró header o hero');
+        }
+    });
+</script>
+</body>
+</html>
